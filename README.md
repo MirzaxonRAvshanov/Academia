@@ -1,2 +1,2 @@
 # Academia
-Web-Platgorm
+Web-Platform
